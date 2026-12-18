@@ -1,8 +1,28 @@
+# Git
 .git
-.venv
-__pycache__
-*.pyc
+.gitignore
+.github
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
 .env
-.env.*
-!.env.example
-docs/screenshots
+
+# Model files - do not include large models in frontend image
+backend/models/
+*.gguf
+*.bin
+
+# Documentation and screenshots
+docs/
+README.md
+LICENSE
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
