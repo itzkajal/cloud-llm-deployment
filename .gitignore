@@ -1,19 +1,28 @@
-.venv/
-__pycache__/
-*.pyc
-.env
-*.log
-.DS_Store
-
-# Downloaded LLM model files
-backend/models/*.gguf
-
-# Environment and secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 .venv/
+venv/
+
+# Downloaded model files
+*.gguf
+*.bin
+backend/models/
+
+# Logs
+*.log
+logs/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
